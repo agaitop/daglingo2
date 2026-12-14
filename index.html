@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f8f6">
+  <meta name="description" content="DagLingo — изучай кумыкский, даргинский, аварский и лезгинский языки.">
+  <title>DagLingo — языки Дагестана</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#home" aria-label="DagLingo — главная" data-action="go-home">
+        <img class="logo__image" src="daglingo-logo.webp" alt="Логотип DagLingo">
+        <span class="logo__text">Dag<span>Lingo</span></span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <button class="nav__btn active" type="button" data-screen="home">Главная</button>
+        <button class="nav__btn" type="button" data-screen="profile">Профиль</button>
+        <button class="nav__btn" type="button" data-screen="settings">Настройки</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main">
+    <section id="screen-home" class="screen active" aria-labelledby="home-title">
+      <div class="hero">
+        <img class="hero__carpet" src="dagestan-carpet.webp" alt="" aria-hidden="true">
+        <div class="hero__eyebrow"><span class="status-dot"></span> Учись в своём темпе</div>
+        <h1 id="home-title" class="hero__title">Языки Дагестана —<br><span>ближе, чем кажется.</span></h1>
+        <p class="hero__subtitle">Изучай слова и выражения, проходи короткие уроки и проверяй себя. В каждом языке — одинаковые темы и одинаковое количество слов.</p>
+        <div class="hero__stats">
+          <div class="hero-stat"><strong id="home-language-count">4</strong><span>языка</span></div>
+          <div class="hero-stat"><strong id="home-word-count">0</strong><span>записей в уроках</span></div>
+          <div class="hero-stat"><strong>Словари</strong><span>проверка слов и значений</span></div>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <div><h2>Выбери язык</h2></div>
+        <span class="section-side-note">4 направления обучения</span>
+      </div>
+
+      <div class="languages-grid">
+        <article class="lang-card lang-card--kumyk" data-lang="kumyk">
+          <div class="lang-card__top">
+            <img class="lang-card__flag" src="kumyk-flag.png" alt="Кумыкский флаг">
+            <span class="lang-card__tag">01</span>
+          </div>
+          <h3 class="lang-card__name">Кумыкский</h3>
+          <p class="lang-card__meta"></p>
+          <div class="lang-card__bottom">
+            <span class="lang-card__progress"></span>
+            <button class="btn btn--primary lang-card__btn" type="button">Начать учить <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+
+        <article class="lang-card lang-card--dargin" data-lang="dargin">
+          <div class="lang-card__top">
+            <img class="lang-card__flag" src="dargin-flag.png" alt="Даргинский флаг">
+            <span class="lang-card__tag">02</span>
+          </div>
+          <h3 class="lang-card__name">Даргинский</h3>
+          <p class="lang-card__meta"></p>
+          <div class="lang-card__bottom">
+            <span class="lang-card__progress"></span>
+            <button class="btn btn--primary lang-card__btn" type="button">Начать учить <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+
+        <article class="lang-card lang-card--avar" data-lang="avar">
+          <div class="lang-card__top">
+            <img class="lang-card__flag" src="avar-flag.png" alt="Аварский флаг">
+            <span class="lang-card__tag">03</span>
+          </div>
+          <h3 class="lang-card__name">Аварский</h3>
+          <p class="lang-card__meta"></p>
+          <div class="lang-card__bottom">
+            <span class="lang-card__progress"></span>
+            <button class="btn btn--primary lang-card__btn" type="button">Начать учить <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+
+        <article class="lang-card lang-card--lezgin" data-lang="lezgin">
+          <div class="lang-card__top">
+            <img class="lang-card__flag" src="lezgin-flag.png" alt="Лезгинский флаг">
+            <span class="lang-card__tag">04</span>
+          </div>
+          <h3 class="lang-card__name">Лезгинский</h3>
+          <p class="lang-card__meta"></p>
+          <div class="lang-card__bottom">
+            <span class="lang-card__progress"></span>
+            <button class="btn btn--primary lang-card__btn" type="button">Начать учить <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+      </div>
+
+      <aside class="source-note">
+        <span class="source-note__icon">i</span>
+        <p><strong>О словаре.</strong> Ссылки под словами ведут к словарным источникам по соответствующей теме. Если у слова есть варианты или диалектные формы, это отмечено отдельно. Важные варианты нужно дополнительно сверять с носителями языка.</p>
+      </aside>
+    </section>
+
+    <section id="screen-path" class="screen" aria-labelledby="path-title">
+      <button class="back-btn" type="button" data-action="go-home">← Все языки</button>
+      <div class="page-heading">
+        <h1 id="path-title">Уроки</h1>
+        <p id="path-subtitle" class="muted"></p>
+      </div>
+      <div class="path-container"></div>
+    </section>
+
+    <section id="screen-lesson" class="screen" aria-labelledby="lesson-title">
+      <div class="lesson-header">
+        <button class="back-btn" type="button" data-action="go-path">← К урокам</button>
+        <div class="lesson-progress-wrap">
+          <div class="lesson-progress-label" id="lesson-step-label">Шаг 1 из 2 · Изучение</div>
+          <div class="progress-bar"><div class="progress-bar__fill" id="lesson-progress"></div></div>
+        </div>
+      </div>
+
+      <div class="page-heading page-heading--lesson">
+        <h1 id="lesson-title">Приветствие</h1>
+        <p id="lesson-subtitle" class="muted"></p>
+      </div>
+
+      <div class="lesson-bird" id="lesson-bird" aria-live="polite" aria-label="Птичка-помощник DagLingo">
+        <div class="lesson-bird__stage">
+          <canvas class="lesson-bird__canvas" id="lesson-bird-canvas" aria-hidden="true"></canvas>
+          <span class="lesson-bird__fallback" aria-hidden="true">🐦</span>
+        </div>
+        <div class="lesson-bird__bubble" id="lesson-bird-message">Я рядом! Давай учиться.</div>
+      </div>
+
+      <div id="study-panel">
+        <div id="cards-study-area" class="cards-study-area"></div>
+        <div class="lesson-actions">
+          <p>Посмотри на слова и открой словарный источник, если хочешь сверить запись.</p>
+          <button id="btn-start-quiz" class="btn btn--primary btn--large" type="button">Перейти к проверке</button>
+        </div>
+      </div>
+
+      <div id="quiz-panel" class="quiz-panel" hidden>
+        <div class="quiz-card">
+          <div class="quiz-card__top">
+            <span id="quiz-counter">Вопрос 1</span>
+            <label>Тип задания
+              <select id="quiz-mode">
+                <option value="choice">Выбор перевода</option>
+                <option value="typing">Ввести перевод</option>
+                <option value="matching">Соединить пары</option>
+                <option value="speed">На скорость · 30 секунд</option>
+              </select>
+            </label>
+          </div>
+          <div id="quiz-timer" class="quiz-timer" hidden></div>
+          <div id="quiz-native" class="quiz-native">Салам</div>
+          <div id="quiz-options" class="quiz-options"></div>
+          <div id="quiz-extra"></div>
+          <p id="quiz-feedback" class="quiz-feedback" aria-live="polite"></p>
+          <button id="btn-next-question" class="btn btn--primary btn--large" type="button" hidden>Следующий вопрос</button>
+        </div>
+      </div>
+
+      <div id="lesson-result" class="lesson-result" hidden>
+        <div class="lesson-result__symbol">✦</div>
+        <h2 id="lesson-result-title">Проверка пройдена!</h2>
+        <p id="lesson-result-text"></p>
+        <div id="lesson-mistakes-box" class="mistake-review" hidden></div>
+        <div class="lesson-result__actions">
+          <button id="btn-review-mistakes" class="btn btn--secondary" type="button" hidden>Повторить сложные слова</button>
+          <button id="btn-retry-quiz" class="btn btn--secondary" type="button" hidden>Повторить проверку</button>
+          <button id="btn-complete-lesson" class="btn btn--primary" type="button" hidden>Получить награду</button>
+          <button id="btn-review-done" class="btn btn--primary" type="button" hidden>К маршруту</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-reward" class="screen screen--center" aria-labelledby="reward-title">
+      <div class="reward-spark">✦</div>
+      <div id="reward-cup-3d" class="reward-cup-3d" role="img" aria-label="Трёхмерный золотой кубок">
+        <span aria-hidden="true">🏆</span>
+      </div>
+      <p class="section-kicker">ОТЛИЧНАЯ РАБОТА</p>
+      <h1 id="reward-title" class="reward__title">Урок пройден!</h1>
+      <p class="reward__text">Ты завершил урок «<strong id="reward-lesson-name">Приветствие</strong>» и повторил <strong id="reward-word-count">4</strong> слов.</p>
+      <div class="reward-xp">
+        <span class="reward-xp__spark">✦</span>
+        <strong id="reward-xp-value">+0 XP</strong>
+        <span id="reward-level-label">Опыт начисляется за каждый новый урок</span>
+        <span class="reward-xp__track"><i id="reward-xp-progress"></i></span>
+      </div>
+      <p id="reward-level-up" class="reward-level-up" hidden></p>
+      <p id="reward-trophy-label" class="reward-trophy-label">Награда за новый этап</p>
+      <div class="reward__actions">
+        <button id="btn-reward-mistakes" class="btn btn--secondary" type="button" hidden>Повторить ошибки урока</button>
+        <button id="btn-continue-path" class="btn btn--primary">Продолжить путь →</button>
+      </div>
+    </section>
+
+    <section id="screen-profile" class="screen" aria-labelledby="profile-title">
+      <div class="page-heading">
+        <p class="section-kicker">ТВОИ РЕЗУЛЬТАТЫ</p>
+        <h1 id="profile-title">Мой профиль</h1>
+        <p class="muted">Прогресс сохраняется в этом браузере на этом устройстве.</p>
+      </div>
+
+      <div class="profile-identity">
+        <div class="profile-avatar" id="profile-avatar-preview">🙂</div>
+        <div class="profile-identity__form">
+          <label for="profile-name">Твоё имя</label>
+          <input id="profile-name" maxlength="24" placeholder="Как тебя зовут?">
+          <label for="profile-avatar">Аватар</label>
+          <select id="profile-avatar">
+            <option>🙂</option>
+            <option>😎</option>
+            <option>🦊</option>
+            <option>🐻</option>
+            <option>🐼</option>
+            <option>🦁</option>
+            <option>🐸</option>
+            <option>🌟</option>
+          </select>
+          <button id="save-profile" class="btn btn--primary" type="button">Сохранить профиль</button>
+          <p id="profile-save-note" class="muted" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="profile-streak">
+        <strong id="stat-streak">0</strong>
+        <span>дней подряд занимаешься 🔥</span>
+      </div>
+
+      <div class="profile-stats">
+        <div class="stat-card"><span class="stat-card__value" id="stat-cups">0</span><span class="stat-card__label">Кубков</span></div>
+        <div class="stat-card"><span class="stat-card__value" id="stat-words">0</span><span class="stat-card__label">Слов изучено</span></div>
+        <div class="stat-card"><span class="stat-card__value" id="stat-lessons">0</span><span class="stat-card__label">Уроков пройдено</span></div>
+        <div class="stat-card stat-card--xp"><span class="stat-card__value" id="stat-xp">0</span><span class="stat-card__label">Опыт XP</span></div>
+        <div class="stat-card"><span class="stat-card__value" id="stat-level">1</span><span class="stat-card__label">Уровень</span></div>
+      </div>
+
+      <div class="profile-section">
+        <div class="section-heading">
+          <div><p class="section-kicker">РАБОТА НАД ОШИБКАМИ</p><h2>Сложные слова</h2></div>
+          <button id="btn-profile-review-mistakes" class="btn btn--primary" type="button" hidden>Повторить сложные слова</button>
+        </div>
+        <div id="profile-mistakes" class="profile-mistakes"></div>
+      </div>
+
+      <div class="profile-section">
+        <div class="section-heading">
+          <div><p class="section-kicker">ПО ЯЗЫКАМ</p><h2>Твой маршрут</h2></div>
+        </div>
+        <div id="profile-languages" class="profile-languages"></div>
+      </div>
+
+      <div class="profile-section">
+        <div class="section-heading">
+          <div><p class="section-kicker">КОЛЛЕКЦИЯ</p><h2>Кубки</h2></div>
+        </div>
+        <div id="trophy-collection" class="trophy-collection"></div>
+      </div>
+
+      <div class="profile-section">
+        <div class="section-heading">
+          <div><p class="section-kicker">НАГРАДЫ</p><h2>Достижения</h2></div>
+        </div>
+        <div id="achievements-list" class="achievements-grid"></div>
+      </div>
+    </section>
+
+    <section id="screen-settings" class="screen" aria-labelledby="settings-title">
+      <div class="page-heading">
+        <p class="section-kicker">ПЕРСОНАЛИЗАЦИЯ</p>
+        <h1 id="settings-title">Настройки</h1>
+        <p class="muted">Настрой DagLingo под себя.</p>
+      </div>
+
+      <div class="settings-panel">
+        <div class="setting-row">
+          <div><strong>Оформление</strong><p class="muted">Светлая или тёмная тема.</p></div>
+          <select id="theme-setting">
+            <option value="light">☀️ Светлая</option>
+            <option value="dark">🌙 Тёмная</option>
+          </select>
+        </div>
+
+        <div class="setting-row">
+          <div><strong>Звуковые эффекты</strong><p class="muted">Звуки нажатий, ответов, наград и реакций птички.</p></div>
+          <label><input id="sound-setting" type="checkbox" checked> Включены</label>
+        </div>
+
+        <div class="setting-row">
+          <div><strong>Спокойный режим</strong><p class="muted">Убирает лишние движения и отключает все звуковые эффекты. Обучение и прогресс работают как обычно.</p></div>
+          <label><input id="calm-setting" type="checkbox"> Включён</label>
+        </div>
+
+        <div class="setting-row">
+          <div><strong>Сбросить прогресс</strong><p class="muted">Удалит результаты, достижения и профиль на этом устройстве.</p></div>
+          <button id="reset-progress" class="btn btn--secondary" type="button">Сбросить</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>DagLingo</span>
+      <span>Учись. Сохраняй. Передавай дальше.</span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js" crossorigin="anonymous" defer></script>
+  <script src="script.js" defer></script>
+  <script src="01_daglingo_data.js"></script>
+  <script src="02_daglingo_app.js"></script>
+  <script src="03_daglingo_events.js"></script>
+</body>
+</html>
